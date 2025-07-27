@@ -1,0 +1,697 @@
+<!-- 1.what is js? -->
+Ans:javascript is a programming language used to make websites  interactive and create dynamic web pages.
+
+
+<!-- 2.importance of javascript? -->
+Ans: javascript is a very important because it makes interactive and dynamicpages.
+with out javascript staticpages it will look like  text and images.
+*click buttons
+*pop-up messages
+*image slidebar
+*form validation
+*Realtime updates
+
+
+<!-- 3.what is hosting ? -->
+Ans:Hosting is the behaviour of javascript variables and function declarations 
+are move to the top of their scope before the code is executed.
+
+Ans:Hosting is the behaviour of javascript variables and function declarations
+are move to the top of their scope before the code is executed.
+
+<!-- 
+4.What is the difference between (loose equality)'==' and (scrit equality)'===' in JavaScript? -->
+Ans: ==(Loose equality) or (Double equality)
+     ===(scrit equality) or (thrible equality)
+
+     checks if the values are equal,
+     if the types are not equal
+
+
+
+
+
+
+<!-- 1.what is js? -->
+Ans:javascript is a programming language used to make websites interactive and create dynamic webpages.
+
+
+
+<!-- 2.importance of javascript? -->
+Ans:javascript is very important because it makes interactive and dynamic.
+with out javascript website should be javascript staticpages it will look like text and images.
+
+     *Clickable buttons
+     *pop-up-mesages
+     *image sliders
+     *form validation
+     *real time updation
+
+
+
+
+<!-- 3.what is hosting ? -->
+Ans:Hoisting is the behaviour of javascript whare variable and function declarations 
+are movied to the top of the scope before the code executed.
+
+
+
+<!-- 4.What is the difference between '==' and '===' in JavaScript? -->
+Ans: == "Loose equality" (or) === "strict equality"
+
+Loose equals == (or) Double equals
+checks if the values are equal,
+even if types are not equal
+javascript automatically converts types
+
+strict equals === (or) triple equals
+checks both value and type must be the same
+no automatic conversion it's more strict and safer.
+
+Example code:
+let a=5;
+let b=5;
+
+console.log(a==b);
+console.log(a===b);
+
+output:
+true 
+false
+always try to use === for better and safer comparisons in javascript
+
+
+<!-- 5.Explain the concept of hoisting. -->
+Ans:Hoisting is the behaviour of javascript whare variables and function declarations
+ are moved to the top of the scope before the code executed
+
+ Example with function:
+
+ greet();
+ function greet(){
+     console.log('Hello!');
+ }
+ output:Hello!
+
+
+<!-- 6.What are the differences between var, let, and const? -->
+Ans:
+
+<!-- Let -->
+var=var can be redeclared
+var a="string"
+console.log(a)     //Redeclaration
+var a="some"       //Reassign
+console.log(a)
+var a="double"
+console.log(a)
+
+
+
+<!-- var -->
+
+let=let cannot be redeclared in the same scope
+let a="string"     /Redeclaration not possible
+console.log(a)       //Reassign possible
+let b="some"       
+console.log(b)      //Error:identifier "a" has already taken
+a="double"         
+console.log(a)
+
+
+
+<!-- const -->
+
+const=const cant be redeclared in the same scope
+const b="React"   //redeclaration
+console.log(b)    //Reassignment
+
+const b="Node"
+console.log(b)      //Error:assignment to a const varable
+
+
+<!-- 7.What is NaN property in js? -->
+Ans:NaN satands for "Not - a -Number"
+it is a special value in javascript that represents an invalied or undefind number.
+=>when a matematical operation doesn't result in a valid number,javascript returns NaN
+Example:
+let result=10 //"apple";
+console.log(result); //NaN
+
+* you can't divide a number by a string like "apple", so the result is NaN
+
+How to check for NaN?
+use to build - in function isNan():
+console.log(is NaN(10/"apple"));  //true
+console.log(is NaN(100));         //false
+
+
+
+<!-- 8.How does the 'this' keyword work in JavaScript? -->
+Ans:this refers to the object that is currently calling the function.
+
+=>It means "who is calling me".
+=>The value of this changes depending on where and how the function is called.
+🔹 Example 1: Inside an Object
+let person = {
+  name: "Uma",
+  greet: function () {
+    console.log(this.name);
+  }
+};
+person.greet(); // Output: Uma
+Explanation:
+Here, this refers to the person object, so this.name is "Uma".
+
+
+🔹 Example 2: In a Regular Function (not inside an object)
+function show() {
+  console.log(this);
+}
+show(); // In browser: refers to the `window` object
+
+
+🔹 Example 3: Inside an Event Listener
+document.getElementById("btn").addEventListener("click", function () {
+  console.log(this); // refers to the button element
+});
+
+
+<!-- 9.What is the purpose of the 'use strict' directive? -->
+Ans:'use strict' is a special directive in JavaScript that tells the browser to run the code in "strict mode".
+It helps you write safer and cleaner code by avoiding common mistakes.
+
+🔹 Where to use it?
+At the top of a JS file or function:
+'use strict';
+function test() {
+  // strict mode applied here
+}
+
+'use strict' = safer JavaScript
+
+
+<!-- 10.Explain the difference between synchronous and asynchronous code in JavaScript. -->
+Ans:Synchronous:---Code runs line by line, one after another. It waits for each task to finish.
+Synchronous Example:
+
+console.log("1");
+console.log("2");
+console.log("3");
+Output:
+1
+2
+3
+Code runs in order. 
+
+Asynchronous----Code can run in the background. It doesn't wait and can move to the next task.
+🔹 Asynchronous Example (using setTimeout):
+console.log("1");
+setTimeout(() => {
+  console.log("2");
+}, 1000); // Runs after 1 second
+
+console.log("3");
+Output:
+1
+3
+2
+➡ setTimeout is asynchronous. It runs later, without blocking the next line.
+
+
+
+
+<!-- 11.passed by value and passed by reference -->
+Ans:
+ Pass by Value:
+Used for primitive types like number, string, boolean.
+A copy of the value is passed.
+Changing the value doesn't affect the original.
+
+Example:
+let a = 10;
+let b = a;
+b = 20;
+
+console.log(a); // 10
+console.log(b); // 20
+➡ b got a copy of a, so changing b doesn’t change a.
+
+🔹 Pass by Reference:
+Used for objects and arrays.
+A reference (address) is passed.
+Changing it affects the original.
+
+Example:
+
+let obj1 = { name: "Uma" };
+let obj2 = obj1;
+obj2.name = "Maheshwari";
+
+console.log(obj1.name); // Maheshwari
+console.log(obj2.name); // Maheshwari
+➡ obj1 and obj2 point to the same object.
+
+
+<!-- 12.What are Promises and how do they work? -->
+ Ans:
+ A Promise is a way to handle asynchronous operations (like API calls, file loading, etc.) in JavaScript.
+ “I promise to return a result later – either success or failure.”
+
+ State	Meaning
+Pending	:The operation is still in progress
+Fulfilled	:The operation completed successfully
+Rejected:	The operation failed (error)
+
+ <!-- Real-Life Example (with setTimeout): -->
+let promise = new Promise((resolve, reject) => {
+  setTimeout(() => {
+    resolve("⏰ 2 seconds done!");
+  }, 2000);
+});
+promise.then((msg) => {
+  console.log(msg);
+});
+🕐 Output after 2 seconds:
+⏰ 2 seconds done!
+
+<!-- 13 How does the async/await syntax work? -->
+Ans:
+🔹 async Keyword:
+Marks a function as asynchronous. It automatically returns a Promise.
+🔹 await Keyword:
+Waits for the Promise to resolve before moving to the next line.
+🔸 Example:
+function delay() {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve("✅ Task finished");
+    }, 2000);
+  });
+}
+
+async function doTask() {
+  console.log("⏳ Start");
+  const result = await delay(); // waits here until promise resolves
+  console.log(result);
+  console.log("🎉 Done");
+}
+
+doTask();
+Output:
+⏳ Start
+(wait 2 seconds)
+✅ Task finished
+🎉 Done
+
+
+
+<!-- 14.What is the difference between null and undefined? -->
+Ans:Simple Explanation:
+undefined	:A variable that has been declared but not assigned a value	
+null	:A variable that is intentionally set to have no value	
+
+ Example of undefined:
+let a;
+console.log(a); // 👉 undefined
+Explanation:
+You declared the variable a, but didn’t assign anything to it. JavaScript sets it to undefined.
+🔹 Example of null:
+let b = null;
+console.log(b); // 👉 null
+Explanation:
+You manually set b to have "no value".
+
+
+
+<!-- 15.Explain the concept of callback functions. -->
+Ans:A callback function is a function passed as an argument to another function,
+and it gets called later — usually after some task is done.
+
+🔹 Simple Example:
+function greet(name, callback) {
+  console.log("Hi " + name);
+  callback(); // call the function passed
+}
+function sayBye() {
+  console.log("Goodbye!");
+}
+greet("Uma", sayBye);
+Output:
+Hi Uma
+Goodbye!
+
+
+
+<!-- 16.What is the difference between forEach() and map()? -->
+Ans:Both forEach() and map() are used to loop through arrays,
+but they behave differently.
+
+🔹 forEach():
+Loops through each item.
+Does not return a new array.
+Used for performing actions (like logging, updating UI, etc.).
+Example:
+const numbers = [1, 2, 3];
+numbers.forEach((num) => {
+  console.log(num * 2);
+});
+➡ Just prints values. No return.
+
+🔹 map():
+Loops through each item.
+Returns a new array with modified values.
+Used for transforming data.
+Example:
+const numbers = [1, 2, 3];
+const doubled = numbers.map((num) => num * 2);
+console.log(doubled); // [2, 4, 6]
+➡ Creates a new array with the doubled values.
+
+
+<!-- 17.How do you handle errors in JavaScript? -->
+Ans:JavaScript handles errors using try...catch blocks.
+It helps to catch and handle errors so your program doesn't crash.
+
+Bonus: finally Block
+try {
+  // risky code
+} catch (err) {
+  // handle error
+} finally {
+  // always runs
+  console.log("✅ Done");
+}
+
+try	Code that might throw an error
+catch	Code to handle the error if it happens
+finally	Code that runs no matter what (optional)
+
+
+
+<!-- 18.What is the purpose of the bind() method? -->
+Ans:The bind() method is used to permanently set the value of this in a function.
+It creates a new function with this bound to the object you provide.
+
+🔹 Why use bind()?
+Sometimes, this inside a function refers to the wrong object.
+Using bind() helps fix the value of this so it works as expected.
+Hello, undefined  // from greetFn()
+Hello, Uma        // from boundGreet()
+
+
+
+<!-- 19.Explain the concept of event bubbling and capturing. -->
+Ans:When an event happens on a nested element (like a button inside a div), it goes through two main phases:
+
+1. Event Capturing (Trickling Phase)
+The event starts from the outermost element (like document)
+It goes down to the target element (where the actual click happens)
+🔹 2. Event Bubbling (Default)
+After reaching the target, the event bubbles up from the target element back to the outer elements
+
+🎯 Example:
+<div id="outer">
+  <button id="inner">Click Me</button>
+</div>
+document.getElementById("outer").addEventListener("click", () => {
+  console.log("Outer DIV clicked");
+});
+document.getElementById("inner").addEventListener("click", () => {
+  console.log("Button clicked");
+});
+🔸 If you click the button:
+Output (bubbling):
+Button clicked
+Outer DIV clicked
+✅ To capture in capturing phase:
+document.getElementById("outer").addEventListener(
+  "click",
+  () => {
+    console.log("Outer DIV clicked (capturing)");
+  },
+  true // 👈 capture phase
+);
+
+
+
+
+<!-- 20.What is memoization and how can it be implemented in JavaScript? -->
+Ans:Memoization is a technique used to speed up function calls by caching (storing) the results of 
+expensive function calls and returning the cached result when the same inputs occur again.
+
+<!-- Why Use Memoization? -->
+To avoid repeating the same calculations
+Useful for slow or repeated functions, like recursive operations or API calls
+
+Example:
+function slowFunction(num) {
+  console.log("Calculating...");
+  return num * 2;
+}
+Calling slowFunction(5) always runs the logic.
+
+
+ <!-- Memoized Version: -->
+function memoize(fn) {
+  const cache = {};
+  return function (num) {
+    if (cache[num]) {
+      return cache[num]; // 🔁 Return cached result
+    } else {
+      const result = fn(num); // 🧮 Call original function
+      cache[num] = result;    // 💾 Store in cache
+      return result;
+    }
+  };
+}
+
+const fastFunction = memoize(slowFunction);
+console.log(fastFunction(5)); // Output: "Calculating..." 10
+console.log(fastFunction(5)); // Output: 10 (from cache ✅)
+
+
+
+<!-- 21.What are arrow functions and how do they differ from regular functions? -->
+Ans:Arrow functions are a shorter way to write regular functions in JavaScript.
+
+👉 Syntax:
+const add = (a, b) => a + b;
+
+✅ Example:
+Regular Function:
+function greet(name) {
+  return "Hello, " + name;
+}
+console.log(greet("Uma")); // Hello, Uma
+
+Arrow Function:
+const greet = (name) => "Hello, " + name;
+console.log(greet("Uma")); // Hello, Uma
+
+Main Point:
+Arrow functions are shorter.
+They are better for simple logic.
+But they don’t work well with this in some cases (like inside objects or classes).
+
+
+
+
+
+
+
+
+
+<!-- 22.Explain the concept of debouncing and throttling. -->
+ 🔁 1. Debouncing — Wait before running
+ Ans:Debouncing waits until the event stops happening for a certain time before it runs the function.
+     Useful for search boxes, form validation, etc.
+
+    
+
+🔁 2. Throttling — Limit how often it runs
+Ans:Throttling ensures a function runs at most once every fixed time, even if the event keeps happening.
+    Useful for scroll events, window resize, etc.
+
+
+<!-- 23.What are generator functions and how are they used? -->
+Ans:✅ Generator Functions in JavaScript — Simple Explanation
+    Generator functions are special functions that can pause and resume their execution using the yield keyword.
+
+🔧 Syntax:
+function* generatorFunction() {
+  yield "Hello";
+  yield "World";
+}
+
+
+<!--24. Explain the concept of currying in JavaScript. -->
+ Ans:✅ Currying in JavaScript — Simple Explanation
+      Currying is a technique where a function with multiple arguments is broken into a series of functions, each taking one argument at a time.
+
+📌 Normal Function:
+javascript
+Copy code
+function add(a, b) {
+  return a + b;
+}
+console.log(add(2, 3)); // 5
+🔁 Curried Function:
+javascript
+Copy code
+function add(a) {
+  return function(b) {
+    return a + b;
+  };
+}
+
+console.log(add(2)(3)); // 5
+🧠 Why Use Currying?
+Reusability — You can create new functions by passing only some values.
+Flexibility — You can call functions step by step.
+
+
+<!-- 25.How does prototypal inheritance work? -->
+Ans:✅ Prototypal Inheritance in JavaScript — Simple Explanation
+     Prototypal inheritance is a way in JavaScript where one object can inherit properties and methods from another object using the prototype chain.
+
+🧠 Key Idea:
+In JavaScript, everything is an object.
+Objects have an internal link to another object called a prototype.
+If a property or method is not found, JavaScript looks up the prototype chain to find it.
+
+🔧 Example:
+const parent = {
+  greet() {
+    return "Hello from parent";
+  }
+};
+
+const child = Object.create(parent);  // child inherits from parent
+console.log(child.greet()); // Hello from parent
+
+
+<!-- 26.What is the event loop in JavaScript? -->
+Ans:✅ Event Loop in JavaScript — Simple Explanation
+The Event Loop is how JavaScript handles asynchronous code like setTimeout, promises, or fetch.
+
+🧠 Key Concept:
+JavaScript is single-threaded, meaning it runs one thing at a time.
+The event loop makes sure that code runs in the right order, especially when some tasks take time.
+
+📌 How It Works (Simple Steps):
+🧾 Call Stack → Where your code runs step by step.
+📬 Web APIs → Like setTimeout() or fetch() handled by the browser.
+📥 Callback Queue → Stores async callbacks waiting to be executed.
+🔁 Event Loop → Keeps checking:
+
+"Is the call stack empty?"
+If yes, push the next callback from the queue to the stack.
+
+
+
+<!-- 27.Explain closures in JavaScript. -->
+Ans: Closures in JavaScript — Simple Explanation
+A closure is when a function remembers variables from its outer function, even after the outer function has finished running.
+
+📌 In Simple Words:
+A closure lets an inner function access variables from an outer function, even after the outer function is done.
+
+🧠 Example:
+function outer() {
+  let name = "Uma";
+  function inner() {
+    console.log("Hello, " + name);
+  }
+  return inner;
+}
+
+const greet = outer();  // outer() runs and returns inner()
+greet();  // Hello, Uma
+🔍 What happens:
+inner() still remembers the variable name from outer().
+That’s a closure!
+
+✅ Where Closures Are Useful:
+Creating private variables
+Function factories
+Callbacks and event handlers
+
+
+<!-- 28.Higher order function ? -->
+Ans:✅ Higher-Order Functions in JavaScript — Simple Explanation
+A Higher-Order Function (HOF) is a function that does one or both of these:
+✅ Takes another function as an argument
+✅ Returns a function
+
+📌 In Simple Words:
+A higher-order function is a function that works with other functions — either by receiving them or returning them.
+
+🧠 Example 1: Passing a function
+javascript
+Copy
+Edit
+function greet(name) {
+  return "Hello " + name;
+}
+
+function processUser(greetFn, userName) {
+  console.log(greetFn(userName));
+}
+
+processUser(greet, "Uma");  // Hello Uma
+✅ processUser is a higher-order function because it takes another function (greet) as input.
+
+🧠 Example 2: Returning a function
+function multiplyBy(x) {
+  return function(y) {
+    return x * y;
+  };
+}
+
+const double = multiplyBy(2);
+console.log(double(5));  // 10
+✅ multiplyBy is a higher-order function because it returns another function.
+
+📌 Common HOFs in JavaScript:
+map()
+
+filter()
+reduce()
+forEach()
+javascript
+
+const numbers = [1, 2, 3];
+const doubled = numbers.map(num => num * 2);
+console.log(doubled); // [2, 4, 6]
+
+
+
+
+
+
+
+<!-- 29.Immediately envoked function? -->
+Ans: Immediately Invoked Function Expression (IIFE) — Simple Explanation
+An IIFE is a function in JavaScript that runs immediately after it's defined.
+
+📌 In Simple Words:
+An IIFE is a function that you define and call at the same time.
+
+🧠 Syntax:
+(function () {
+  console.log("I run immediately!");
+})();
+✅ Output: I run immediately!
+
+🔧 Why use IIFE?
+To avoid polluting the global scope
+To create a private block of code
+To run code right away
+✅ Example with variables:
+
+(function () {
+  let message = "Hello, Uma!";
+  console.log(message);
+})();
+message is private inside the IIFE — not accessible outside.
