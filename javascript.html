@@ -1,34 +1,31 @@
-<!-- 1.what is js? -->
+<!-- 1.what is js?
 Ans:javascript is a programming language used to make websites  interactive and create dynamic web pages.
 
 
 <!-- 2.importance of javascript? -->
-Ans: javascript is a very important because it makes interactive and dynamicpages.
+<!-- Ans: javascript is a very important because it makes interactive and dynamicpages.
 with out javascript staticpages it will look like  text and images.
 *click buttons
 *pop-up messages
 *image slidebar
 *form validation
-*Realtime updates
+*Realtime updates -->
 
 
 <!-- 3.what is hosting ? -->
-Ans:Hosting is the behaviour of javascript variables and function declarations 
+<!-- Ans:Hosting is the behaviour of javascript variables and function declarations 
 are move to the top of their scope before the code is executed.
 
 Ans:Hosting is the behaviour of javascript variables and function declarations
-are move to the top of their scope before the code is executed.
+are move to the top of their scope before the code is executed. -->
 
 <!-- 
 4.What is the difference between (loose equality)'==' and (scrit equality)'===' in JavaScript? -->
-Ans: ==(Loose equality) or (Double equality)
+<!-- Ans: ==(Loose equality) or (Double equality)
      ===(scrit equality) or (thrible equality)
 
      checks if the values are equal,
-     if the types are not equal
-
-
-
+     if the types are not equal --> -->
 
 
 
@@ -47,8 +44,8 @@ with out javascript website should be javascript staticpages it will look like t
      *form validation
      *real time updation
 
-
-
+    
+      
 
 <!-- 3.what is hosting ? -->
 Ans:Hoisting is the behaviour of javascript whare variable and function declarations 
@@ -56,17 +53,16 @@ are movied to the top of the scope before the code executed.
 
 
 
+
 <!-- 4.What is the difference between '==' and '===' in JavaScript? -->
 Ans: == "Loose equality" (or) === "strict equality"
 
-Loose equals == (or) Double equals
-checks if the values are equal,
-even if types are not equal
+Loose equals == (or) Double equals                         strict equals === (or) triple equals
+checks if the values are equal,                          checks both value and type must be the same
+even if types are not equal                              no automatic conversion it's more strict and safer.
 javascript automatically converts types
 
-strict equals === (or) triple equals
-checks both value and type must be the same
-no automatic conversion it's more strict and safer.
+
 
 Example code:
 let a=5;
@@ -97,7 +93,7 @@ Ans:Hoisting is the behaviour of javascript whare variables and function declara
 <!-- 6.What are the differences between var, let, and const? -->
 Ans:
 
-<!-- Let -->
+<!-- var -->
 var=var can be redeclared
 var a="string"
 console.log(a)     //Redeclaration
@@ -105,10 +101,10 @@ var a="some"       //Reassign
 console.log(a)
 var a="double"
 console.log(a)
+     
 
 
-
-<!-- var -->
+<!-- let -->
 
 let=let cannot be redeclared in the same scope
 let a="string"     /Redeclaration not possible
@@ -123,7 +119,7 @@ console.log(a)
 <!-- const -->
 
 const=const cant be redeclared in the same scope
-const b="React"   //redeclaration
+const b="React"   //redeclaration,
 console.log(b)    //Reassignment
 
 const b="Node"
@@ -134,7 +130,7 @@ console.log(b)      //Error:assignment to a const varable
 Ans:NaN satands for "Not - a -Number"
 it is a special value in javascript that represents an invalied or undefind number.
 =>when a matematical operation doesn't result in a valid number,javascript returns NaN
-Example:
+Example: 
 let result=10 //"apple";
 console.log(result); //NaN
 
@@ -142,17 +138,15 @@ console.log(result); //NaN
 
 How to check for NaN?
 use to build - in function isNan():
-console.log(is NaN(10/"apple"));  //true
+console.log(is NaN(10/"apple"));  //truel..l 
 console.log(is NaN(100));         //false
 
 
 
 <!-- 8.How does the 'this' keyword work in JavaScript? -->
-Ans:this refers to the object that is currently calling the function.
-
-=>It means "who is calling me".
-=>The value of this changes depending on where and how the function is called.
-🔹 Example 1: Inside an Object
+Ans:'this' refers to the object that is currently calling the function.
+=>The value of 'this' changes depending on where and how the function is called.
+<!-- 🔹 Example 1: Inside an Object -->
 let person = {
   name: "Uma",
   greet: function () {
@@ -164,14 +158,14 @@ Explanation:
 Here, this refers to the person object, so this.name is "Uma".
 
 
-🔹 Example 2: In a Regular Function (not inside an object)
+<!-- 🔹 Example 2: In a Regular Function (not inside an object) -->
 function show() {
   console.log(this);
 }
 show(); // In browser: refers to the `window` object
 
 
-🔹 Example 3: Inside an Event Listener
+<!-- 🔹 Example 3: Inside an Event Listener -->
 document.getElementById("btn").addEventListener("click", function () {
   console.log(this); // refers to the button element
 });
@@ -197,12 +191,12 @@ Synchronous Example:
 
 console.log("1");
 console.log("2");
-console.log("3");
+console.log("3");/
 Output:
 1
 2
 3
-Code runs in order. 
+Code runs in order.  
 
 Asynchronous----Code can run in the background. It doesn't wait and can move to the next task.
 🔹 Asynchronous Example (using setTimeout):
@@ -228,13 +222,14 @@ Used for primitive types like number, string, boolean.
 A copy of the value is passed.
 Changing the value doesn't affect the original.
 
+
 Example:
 let a = 10;
 let b = a;
 b = 20;
 
 console.log(a); // 10
-console.log(b); // 20
+console.log(b); // 20   
 ➡ b got a copy of a, so changing b doesn’t change a.
 
 🔹 Pass by Reference:
@@ -258,12 +253,13 @@ console.log(obj2.name); // Maheshwari
  A Promise is a way to handle asynchronous operations (like API calls, file loading, etc.) in JavaScript.
  “I promise to return a result later – either success or failure.”
 
- State	Meaning
+State	Meaning
 Pending	:The operation is still in progress
-Fulfilled	:The operation completed successfully
+Fulfilled	:The operation completed successfully '[[]]'
 Rejected:	The operation failed (error)
 
- <!-- Real-Life Example (with setTimeout): -->
+ <!-- Real-Life Example (with setTimeout): --> 
+  
 let promise = new Promise((resolve, reject) => {
   setTimeout(() => {
     resolve("⏰ 2 seconds done!");
@@ -275,12 +271,12 @@ promise.then((msg) => {
 🕐 Output after 2 seconds:
 ⏰ 2 seconds done!
 
-<!-- 13 How does the async/await syntax work? -->
+<!-- 13. How does the async/await syntax work? -->
 Ans:
 🔹 async Keyword:
 Marks a function as asynchronous. It automatically returns a Promise.
 🔹 await Keyword:
-Waits for the Promise to resolve before moving to the next line.
+aWaits for the Promise to resolve before moving to the next line.
 🔸 Example:
 function delay() {
   return new Promise((resolve) => {
@@ -308,8 +304,9 @@ Output:
 
 <!-- 14.What is the difference between null and undefined? -->
 Ans:Simple Explanation:
-undefined	:A variable that has been declared but not assigned a value	
 null	:A variable that is intentionally set to have no value	
+undefined	:A variable that has been declared but not assigned a value	
+	
 
  Example of undefined:
 let a;
@@ -437,8 +434,7 @@ document.getElementById("outer").addEventListener(
 
 
 <!-- 20.What is memoization and how can it be implemented in JavaScript? -->
-Ans:Memoization is a technique used to speed up function calls by caching (storing) the results of 
-expensive function calls and returning the cached result when the same inputs occur again.
+Ans:Memoization means storing the result of a function so that when the same input is given again, we don’t repeat the calculation.
 
 <!-- Why Use Memoization? -->
 To avoid repeating the same calculations
@@ -498,16 +494,10 @@ But they don’t work well with this in some cases (like inside objects or class
 
 
 
-
-
-
-
 <!-- 22.Explain the concept of debouncing and throttling. -->
  🔁 1. Debouncing — Wait before running
  Ans:Debouncing waits until the event stops happening for a certain time before it runs the function.
      Useful for search boxes, form validation, etc.
-
-    
 
 🔁 2. Throttling — Limit how often it runs
 Ans:Throttling ensures a function runs at most once every fixed time, even if the event keeps happening.
@@ -523,7 +513,6 @@ function* generatorFunction() {
   yield "Hello";
   yield "World";
 }
-
 
 <!--24. Explain the concept of currying in JavaScript. -->
  Ans:✅ Currying in JavaScript — Simple Explanation
@@ -664,7 +653,6 @@ javascript
 const numbers = [1, 2, 3];
 const doubled = numbers.map(num => num * 2);
 console.log(doubled); // [2, 4, 6]
-
 
 
 
